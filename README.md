@@ -6,44 +6,67 @@
 
 <img src="assets/divider.svg" alt="" width="100%" height="3">
 
-## ✦ About Me
+## ✦ Hi, I'm Arjun 👋
 
-<!-- Replace the line below with your existing About Me text -->
-[Paste your existing About Me text here]
+I'm a BCA graduate interested in Data Analytics and Machine Learning.
+
+I enjoy working with data, exploring patterns, building visualizations and experimenting with machine learning models. I'm currently focused on improving my analytical skills and applying what I learn through practical projects.
 
 <img src="assets/divider.svg" alt="" width="100%" height="3">
 
-## ✦ Tech Stack
+## ✦ 🛠️ Tech Stack
 
-<div align="center">
+**Programming & Querying**
+
 <table>
   <tr>
-    <td align="center" width="140"><img src="assets/icons/python.svg" width="48" height="48" alt="Python"><br><sub>Python</sub></td>
-    <td align="center" width="140"><img src="assets/icons/sql.svg" width="48" height="48" alt="SQL"><br><sub>SQL</sub></td>
-    <td align="center" width="140"><img src="assets/icons/pandas.svg" width="48" height="48" alt="Pandas"><br><sub>Pandas</sub></td>
-    <td align="center" width="140"><img src="assets/icons/numpy.svg" width="48" height="48" alt="NumPy"><br><sub>NumPy</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="140"><img src="assets/icons/matplotlib.svg" width="48" height="48" alt="Matplotlib"><br><sub>Matplotlib</sub></td>
-    <td align="center" width="140"><img src="assets/icons/seaborn.svg" width="48" height="48" alt="Seaborn"><br><sub>Seaborn</sub></td>
-    <td align="center" width="140"><img src="assets/icons/powerbi.svg" width="48" height="48" alt="Power BI"><br><sub>Power BI</sub></td>
-    <td align="center" width="140"><img src="assets/icons/tableau.svg" width="48" height="48" alt="Tableau"><br><sub>Tableau</sub></td>
+    <td align="center" width="120"><img src="assets/icons/python.svg" width="44" height="44" alt="Python"><br><sub>Python</sub></td>
+    <td align="center" width="120"><img src="assets/icons/sql.svg" width="44" height="44" alt="SQL"><br><sub>SQL</sub></td>
   </tr>
 </table>
-</div>
+
+**Data Analysis**
+
+<table>
+  <tr>
+    <td align="center" width="120"><img src="assets/icons/pandas.svg" width="44" height="44" alt="Pandas"><br><sub>Pandas</sub></td>
+    <td align="center" width="120"><img src="assets/icons/numpy.svg" width="44" height="44" alt="NumPy"><br><sub>NumPy</sub></td>
+  </tr>
+</table>
+
+**Data Visualization**
+
+<table>
+  <tr>
+    <td align="center" width="120"><img src="assets/icons/matplotlib.svg" width="44" height="44" alt="Matplotlib"><br><sub>Matplotlib</sub></td>
+    <td align="center" width="120"><img src="assets/icons/seaborn.svg" width="44" height="44" alt="Seaborn"><br><sub>Seaborn</sub></td>
+    <td align="center" width="120"><img src="assets/icons/powerbi.svg" width="44" height="44" alt="Power BI"><br><sub>Power BI</sub></td>
+    <td align="center" width="120"><img src="assets/icons/tableau.svg" width="44" height="44" alt="Tableau"><br><sub>Tableau</sub></td>
+  </tr>
+</table>
+
+**Machine Learning**
+
+- Scikit-learn
+- Supervised Learning
+- Model Evaluation
 
 <img src="assets/divider.svg" alt="" width="100%" height="3">
 
-## ✦ Currently Learning
+## ✦ 📚 Currently Learning
 
-<!-- Replace the line below with your existing Currently Learning list -->
-[Paste your existing Currently Learning content here]
+- Advanced SQL
+- Power BI and Dashboard Development
+- Machine Learning
+- Practical Data Analysis
 
 <img src="assets/divider.svg" alt="" width="100%" height="3">
 
-## ✦ Projects
+## ✦ 🚀 Projects
 
-*Coming soon.*
+I use this space to document my learning and share projects related to data analysis, visualization and machine learning.
+
+More projects will be added as I continue building and exploring.
 
 <!--
 Add each project like this:
@@ -55,9 +78,10 @@ One-line description of what it does.
 
 <img src="assets/divider.svg" alt="" width="100%" height="3">
 
-## ✦ Contact
+## ✦ 🤝 Connect With Me
 
-*Contact details coming soon.*
+- LinkedIn: [Your LinkedIn URL]
+- Email: [Your Professional Email]
 
 <!--
 Add only what you want public, for example:
