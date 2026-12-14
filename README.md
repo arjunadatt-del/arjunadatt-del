@@ -18,21 +18,37 @@ I enjoy working with data, exploring patterns, building visualizations and exper
 
 **Programming & Querying**
 
-<table>
-  <tr>
-    <td align="center" width="120"><img src="assets/icons/python.svg" width="44" height="44" alt="Python"><br><sub>Python</sub></td>
-    <td align="center" width="120"><img src="assets/icons/sql.svg" width="44" height="44" alt="SQL"><br><sub>SQL</sub></td>
-  </tr>
-</table>
+<h2>✨ 🛠️ Tech Stack</h2>
 
-**Data Analysis**
+<h3>Programming & Querying</h3>
 
-<table>
-  <tr>
-    <td align="center" width="120"><img src="assets/icons/pandas.svg" width="44" height="44" alt="Pandas"><br><sub>Pandas</sub></td>
-    <td align="center" width="120"><img src="assets/icons/numpy.svg" width="44" height="44" alt="NumPy"><br><sub>NumPy</sub></td>
-  </tr>
-</table>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
+
+<h3>Data Analysis</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</p>
+
+<h3>Data Visualization</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+</p>
+
+<h3>Machine Learning</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supervised_Learning-6C3483?style=for-the-badge"/>
+</p>
 
 **Data Visualization**
 
