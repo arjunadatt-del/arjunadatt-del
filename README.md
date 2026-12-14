@@ -50,22 +50,7 @@ I enjoy working with data, exploring patterns, building visualizations and exper
   <img src="https://img.shields.io/badge/Supervised_Learning-6C3483?style=for-the-badge"/>
 </p>
 
-**Data Visualization**
 
-<table>
-  <tr>
-    <td align="center" width="120"><img src="assets/icons/matplotlib.svg" width="44" height="44" alt="Matplotlib"><br><sub>Matplotlib</sub></td>
-    <td align="center" width="120"><img src="assets/icons/seaborn.svg" width="44" height="44" alt="Seaborn"><br><sub>Seaborn</sub></td>
-    <td align="center" width="120"><img src="assets/icons/powerbi.svg" width="44" height="44" alt="Power BI"><br><sub>Power BI</sub></td>
-    <td align="center" width="120"><img src="assets/icons/tableau.svg" width="44" height="44" alt="Tableau"><br><sub>Tableau</sub></td>
-  </tr>
-</table>
-
-**Machine Learning**
-
-- Scikit-learn
-- Supervised Learning
-- Model Evaluation
 
 <img src="assets/divider.svg" alt="" width="100%" height="3">
 
