@@ -60,28 +60,7 @@ I enjoy working with data, exploring patterns, building visualizations and exper
 - Machine Learning
 - Practical Data Analysis
 
-<img src="assets/divider.svg" alt="" width="100%" height="3">
 
-## ✦ 🚀 Projects
-
-I use this space to document my learning and share projects related to data analysis, visualization and machine learning.
-
-More projects will be added as I continue building and exploring.
-
-<!--
-Add each project like this:
-
-### [Project Name](https://github.com/your-username/repo-name)
-One-line description of what it does.
-**Tools:** Python, Pandas, Seaborn
--->
-
-<img src="assets/divider.svg" alt="" width="100%" height="3">
-
-## ✦ 🤝 Connect With Me
-
-- LinkedIn: [Your LinkedIn URL]
-- Email: [Your Professional Email]
 
 <!--
 Add only what you want public, for example:
